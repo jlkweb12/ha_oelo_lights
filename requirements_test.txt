@@ -1,2 +1,5 @@
 pytest-cov==7.1.0
-pytest-homeassistant-custom-component==0.13.364
+pytest-homeassistant-custom-component==0.13.375
+# Match habluetooth in Home Assistant's package_constraints.txt for the version
+# the line above installs. Unpinned, pip picks a release its fixtures can't patch.
+habluetooth==7.1.2

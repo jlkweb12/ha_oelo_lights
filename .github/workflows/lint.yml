@@ -33,7 +33,7 @@ jobs:
         with:
           python-version: "3.14"
       - name: Install ruff
-        run: pip install ruff==0.16.7
+        run: pip install ruff==0.17.8
       - name: Ruff check
         run: ruff check custom_components/ tests/
       - name: Ruff format check
